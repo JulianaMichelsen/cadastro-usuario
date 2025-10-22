@@ -32,7 +32,7 @@ O projeto implementa uma API simples para gerenciar usuários, com operações b
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seuusuario/cadastro-usuario.git
+   git clone https://github.com/JulianaMichelsen/cadastro-usuario.git
    ```
 
 2. Acesse o diretório do projeto:
